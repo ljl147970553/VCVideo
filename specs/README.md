@@ -17,3 +17,7 @@ specs/iterations/<id>-<name>/
 ```
 
 迭代规格必须引用 `specs/baseline/`，只写相对基线的增量和变更。不要改写基线文件。未建立迭代目录之前，实现范围就是基线本身。
+
+当前迭代：
+
+- `specs/iterations/001-agent-design/`：编排 Agent 的职责、校验归属、从输入到导出的流程，以及模块交互。需求增量见 `requirements.md`，技术增量见 `technical.md`。
